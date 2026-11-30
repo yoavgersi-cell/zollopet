@@ -13,6 +13,71 @@ export const freshDogFoodArticles: ArticleData[] = [
   freshDogFoodCompleteGuide,
   freshDogFoodHealthGuide,
   {
+    slug: "farmers-dog-vs-freshpet",
+    title: "The Farmer's Dog vs Freshpet: Which Fresh Food Wins?",
+    description:
+      "The Farmer's Dog vs Freshpet - personalized frozen delivery against gently cooked retail-fridge food. The real differences in sourcing, portioning, logistics and cost.",
+    category: "Comparison",
+    readTime: "10 min read",
+    publishedAt: "2026-11-30",
+    updatedAt: "2026-11-30",
+    heroColor: "#8A6D1F",
+    showTopProviders: true,
+    keyTakeaways: [
+      "These are two different models, not two versions of one thing: The Farmer's Dog is a personalized, pre-portioned fresh food shipped frozen on a subscription; Freshpet is gently cooked food you buy off a store fridge with no commitment.",
+      "The Farmer's Dog markets itself as human-grade (ingredients and kitchens held to human-food standards) and portions each meal to your specific dog; Freshpet is a generalist retail recipe where portioning is on you.",
+      "Logistics differ: The Farmer's Dog needs freezer space and thaw-ahead planning; Freshpet is fridge-fresh and ready to serve the minute you get home.",
+      "The Farmer's Dog is a premium subscription; Freshpet is cheaper and pay-as-you-go. We haven't verified current pricing for either - quote your own dog, because fresh-food cost scales with dog size.",
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body:
+          "Neither one is simply \"better\" - they solve different problems, and the right pick depends on what you want. The Farmer's Dog is the personalized premium option: human-grade recipes, developed with veterinary nutritionists, portioned precisely to your individual dog and shipped frozen to your door on a subscription. Freshpet is the convenient retail option: gently cooked fresh food you grab from a store fridge, feed today, and stop buying anytime, with no quiz and no commitment. If you want food tailored to your dog with the thinking handled for you - and you have freezer space and don't mind a subscription - The Farmer's Dog is built for you. If you want a fresher-than-kibble upgrade you can buy locally, cheaply, with zero commitment, Freshpet is built for you. The rest of this comparison is really about which of those trade-offs fits your dog and your life.",
+      },
+      {
+        heading: "Two different models",
+        body:
+          "The single most important thing to understand is that these brands operate on opposite models. The Farmer's Dog is a direct-to-consumer subscription: you fill in your dog's details, it builds a plan, and pre-portioned fresh meals arrive frozen on a recurring schedule. Freshpet is a retail product: it sits in branded refrigerators in grocery and pet stores, and you buy a roll or bag like any other grocery item. That difference cascades into everything else - personalization, how the food reaches you, how you store it, cost, and commitment. So before comparing ingredients or price, ask the structural question first: do you want a tailored service that shows up at your door, or a fresh product you pick up when you're already shopping? Our <a href=\"/fresh-dog-food/articles/freshpet-vs-fresh-dog-food-delivery\">Freshpet vs fresh delivery</a> overview frames this model split across the whole category; this piece runs it specifically against the category's most popular delivery brand.",
+      },
+      {
+        heading: "Personalization: portioned to your dog vs one-size recipe",
+        body:
+          "This is where The Farmer's Dog earns its premium. It portions every meal to your specific dog, accounting for age, weight, body condition, breed, activity level and spay/neuter status - so there's no scooping, no guessing cups, and weight management is built into the plan rather than left to you. For an owner who struggles to get portions right (and over- or under-feeding is one of the most common feeding mistakes), that precision is the product. Freshpet, as a retail generalist, doesn't personalize: you buy a standard recipe and do your own portion math against the feeding guide on the package. That's not a flaw so much as a model difference - retail food can't know your dog - but if hands-off portion control matters to you, it's a real point for The Farmer's Dog.",
+      },
+      {
+        heading: "Human-grade vs fresh: what the labels mean",
+        body:
+          "The Farmer's Dog markets itself explicitly as human-grade, which has a specific meaning: the ingredients, and the facilities that make the food, are held to the same standards that govern human food, and its recipes are developed with board-certified veterinary nutritionists. Freshpet is gently cooked fresh food - a genuine step up in processing and moisture from kibble - but it does not position itself as human-grade the way The Farmer's Dog does; it's a fresh, refrigerated pet food sold at retail scale. For many dogs the practical nutritional gap is smaller than the marketing suggests, and both are complete-and-balanced when the label says so - but if \"human-grade\" sourcing is something you specifically care about, that's a verified distinction in The Farmer's Dog's favor. As always, read the label on the exact recipe: our <a href=\"/fresh-dog-food/articles/is-freshpet-good-for-dogs\">Is Freshpet good for dogs?</a> piece covers Freshpet's AAFCO statements and the adult-vs-all-life-stages catch in detail.",
+      },
+      {
+        heading: "Storage and logistics: freezer vs fridge",
+        body:
+          "A difference people underestimate until it's in their kitchen. The Farmer's Dog ships frozen, so you need freezer space for the delivery and a thaw-ahead routine - you move packs to the fridge before you need them, and once thawed they keep for a limited window. Freshpet is refrigerated, not frozen: it's fully cooked and ready to serve straight from the store fridge, no thawing, with the roll used within roughly a week of opening. If your freezer is already full, or you don't want to plan thawing around mealtimes, Freshpet's grab-and-serve convenience is a genuine advantage. If you'd rather stock up a month at a time and not shop for food, The Farmer's Dog's frozen-delivery model is the easier rhythm. Neither is harder in the abstract - they just fit different kitchens and habits.",
+      },
+      {
+        heading: "Nutrition and macros",
+        body:
+          "Both are meat-forward, higher-moisture foods that beat dry kibble on water content and processing. The difference shows up in formulation philosophy. The Farmer's Dog builds whole-food recipes portioned as complete meals, and tends to sit higher on protein and whole ingredients. Freshpet's dog recipes, as independent reviewers note, often run higher in carbohydrate and a bit lower in protein than the premium delivery brands - part of which is the as-fed-versus-dry-matter illusion of any high-moisture food, and part of which is real recipe formulation. For most healthy dogs either is a solid, complete diet when the label confirms it; for an owner specifically chasing a high-protein, whole-food profile, The Farmer's Dog leans that way. The honest rule holds for both: read the full guaranteed analysis and ingredient panel on the exact recipe, because that - not the brand's reputation - is what your dog actually eats.",
+      },
+      {
+        heading: "Cost and commitment",
+        body:
+          "This is usually the deciding factor, and it's where honesty matters most. The Farmer's Dog is a premium subscription - you commit to a recurring plan, and fresh delivery for a large dog adds up fast because you're feeding real food by weight. Freshpet is cheaper per serving and pay-as-you-go: no subscription, no commitment, buy one roll to try it. We haven't verified current pricing for either brand, and we won't quote numbers we can't stand behind - fresh-food cost swings enormously with your dog's size, so the only figure that matters is the quote for your actual dog. Get The Farmer's Dog's plan price for your dog, check Freshpet's shelf price for the roll size you'd use, and compare per-day cost, not sticker price. Our <a href=\"/fresh-dog-food/articles/is-fresh-dog-food-worth-it\">is fresh dog food worth it</a> guide walks through that cost-versus-benefit math in depth.",
+      },
+      {
+        heading: "Where each one wins",
+        body:
+          "The Farmer's Dog is the clear answer if you want food tailored to your specific dog, a human-grade standard, portioning handled for you, and a higher-protein whole-food profile - and you have freezer space and are fine with a subscription. It's one of the brands we rank at the top of the category; our <a href=\"/fresh-dog-food/reviews/farmers-dog\">Farmer's Dog review</a> covers the plan in full. Freshpet is the clear answer if you want to try fresh food today without a subscription, you value buying locally and cheaply, you don't want to manage a freezer or delivery schedule, and zero commitment matters more than personalization. It's the lowest-friction way to get off dry-only feeding. Many owners even use them in sequence: Freshpet to test whether their dog takes to fresh food at all, then a delivery brand like The Farmer's Dog once they've decided to commit.",
+      },
+      {
+        heading: "How to choose - and the bottom line",
+        body:
+          "Decide on the model first, the brand second. Ask four questions: Do I want food personalized and portioned to my dog, or a standard recipe I portion myself? Do I have freezer space and want delivery, or do I prefer grabbing it at the store? Is a human-grade standard something I specifically want? And which actually costs less per day for my dog's size? If your answers lean tailored, delivered, human-grade and you'll pay for it, The Farmer's Dog is your pick. If they lean convenient, local, cheap and no-commitment, Freshpet is. Both are real upgrades over dry-only feeding, so there's no wrong answer - only the one that fits your dog and your routine. Whichever you choose, transition over a week or so and check with your vet for puppies, seniors, or any dog with a health condition. If you want to see how The Farmer's Dog stacks up against the other delivery brands too, the <a href=\"/fresh-dog-food\">full fresh dog food comparison</a> ranks them side by side.",
+      },
+    ],
+  },
+  {
     slug: "is-freshpet-good-for-dogs",
     title: "Is Freshpet Good for Dogs? An Honest Review",
     description:

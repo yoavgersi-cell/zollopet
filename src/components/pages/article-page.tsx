@@ -19,6 +19,11 @@ import { notFound, permanentRedirect } from "next/navigation";
 // truncates around 65), descriptions <= 160, keywords front-loaded.
 const ARTICLE_SEO_OVERRIDES: Record<string, { title?: string; description?: string }> = {
   // fresh-dog-food
+  "fresh-dog-food:farmers-dog-vs-freshpet": {
+    title: "The Farmer's Dog vs Freshpet Compared",
+    description:
+      "The Farmer's Dog vs Freshpet: personalized frozen delivery vs gently cooked retail food - sourcing, portioning, storage and cost, compared honestly.",
+  },
   "fresh-dog-food:is-freshpet-good-for-dogs": {
     title: "Is Freshpet Good for Dogs? Honest Review",
     description:
