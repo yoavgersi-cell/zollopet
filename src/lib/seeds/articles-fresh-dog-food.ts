@@ -22,6 +22,8 @@ export const freshDogFoodArticles: ArticleData[] = [
     publishedAt: "2026-11-30",
     updatedAt: "2026-11-30",
     heroColor: "#8A6D1F",
+    heroImage: "/article-images/farmers-dog-vs-freshpet.webp",
+    heroImageAlt: "A happy, healthy dog beside a bowl of fresh dog food - illustrating farmers dog vs freshpet",
     showTopProviders: true,
     keyTakeaways: [
       "These are two different models, not two versions of one thing: The Farmer's Dog is a personalized, pre-portioned fresh food shipped frozen on a subscription; Freshpet is gently cooked food you buy off a store fridge with no commitment.",
