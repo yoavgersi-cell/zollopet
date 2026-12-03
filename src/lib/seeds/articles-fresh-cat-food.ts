@@ -12,6 +12,71 @@ export const freshCatFoodArticles: ArticleData[] = [
   freshCatFoodCompleteGuide,
   freshCatFoodCostGuide,
   {
+    slug: "smalls-vs-raised-right-vs-darwins",
+    title: "Smalls vs Raised Right vs Darwin's: Best Fresh Cat Food?",
+    description:
+      "Smalls vs Raised Right vs Darwin's - the gently cooked all-rounder, the limited-ingredient specialist and the raw option, compared honestly for your cat.",
+    category: "Comparison",
+    readTime: "10 min read",
+    publishedAt: "2026-12-03",
+    updatedAt: "2026-12-03",
+    heroColor: "#0F766E",
+    showTopProviders: true,
+    keyTakeaways: [
+      "These three solve different problems: Smalls is the gently cooked all-rounder with the widest recipe variety, Raised Right is the limited-ingredient specialist, and Darwin's is the raw option.",
+      "Smalls and Raised Right are gently cooked; Darwin's is raw and frozen - so the first real decision is cooked vs raw, and raw carries handling and suitability questions worth a vet conversation.",
+      "For a picky cat, Smalls' variety of recipes and textures gives you the most chances to find acceptance; for a cat with sensitivities, Raised Right's short, low-carbohydrate ingredient lists are the stronger match.",
+      "We haven't verified current pricing for any of the three - fresh and raw cat food is quote-and-trial, and promotions change constantly, so price your own cat before deciding.",
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body:
+          "If you want one fresh cat food that most cats will eat and that's easy to live with, Smalls is the all-rounder - gently cooked, made specifically for cats, with the widest range of recipes and textures. If your cat has food sensitivities or you want the shortest, cleanest ingredient list, Raised Right is the limited-ingredient specialist, with very low-carbohydrate recipes and a deliberately small menu. If you've decided - ideally with your vet - that you want to feed raw, Darwin's is the raw option: complete, ground, frozen raw meals delivered on a subscription. That's the whole comparison in one paragraph: all-rounder, limited-ingredient specialist, or raw. The rest of this piece is about matching those to your specific cat, because the \"best\" one is simply the one your cat will eat and that fits your household - not a universal winner.",
+      },
+      {
+        heading: "Three different philosophies",
+        body:
+          "It's tempting to rank these one-to-three, but they're built for different cats. Smalls and Raised Right are both gently cooked fresh foods - human-grade, meat-forward, higher-moisture - but they aim at different owners: Smalls at variety and broad acceptance, Raised Right at simplicity and sensitivity. Darwin's sits in a different category entirely: it's raw, not cooked, which is a genuine fork in the road rather than a minor spec. So the honest way to choose is to answer two questions in order. First: cooked or raw? If raw gives you pause - and for many households, especially those with young kids, older adults or anyone immunocompromised, it should - then it's really Smalls vs Raised Right, and Darwin's is off the table. Second, if you're staying cooked: do you want variety and the best shot at pleasing a picky cat (Smalls), or a short, low-carb, limited-ingredient formula for a sensitive one (Raised Right)? Get those two questions in the right order and the three-way mostly resolves itself.",
+      },
+      {
+        heading: "Smalls - the gently cooked all-rounder",
+        body:
+          `Smalls is built specifically for cats - not a dog brand with a cat line bolted on - and gently cooked, with the widest recipe variety of the three (multiple proteins and textures, from smooth to ground). That variety is its real advantage: with a famously picky species, having several recipes and textures to try dramatically raises your odds of finding one your cat will actually eat, and acceptance is a genuine nutritional factor in cats, not a nicety. It's human-grade by its own account - made in USDA human-food facilities - and the subscription experience is generally the smoothest of the three, which is why it tends to land at the top of "best fresh cat food" lists. The honest limits: it's a subscription with the fridge-or-freezer logistics that implies, and as a premium fresh food it costs more than kibble or canned. Our <a href="/fresh-cat-food/reviews/smalls">Smalls review</a> covers the plan in detail, and <a href="/fresh-cat-food/smalls-vs-raised-right">Smalls vs Raised Right</a> runs the head-to-head if those two are your finalists.`,
+      },
+      {
+        heading: "Raised Right - the limited-ingredient specialist",
+        body:
+          `Raised Right's whole identity is simplicity: short ingredient lists, small-batch gently cooked recipes, and notably low carbohydrate - its recipes run very low on carbs, which suits the obligate-carnivore shape of a cat's diet well. The menu is deliberately small (a handful of chicken- and turkey-based recipes, some with pumpkin), which is exactly the point for a cat with food sensitivities or an owner who wants to know every ingredient on the label. The trade-offs are the flip side of the same coin: fewer recipes means fewer options if your cat is picky, the texture runs a bit chunkier than Smalls, and some cats simply prefer a smoother food. So Raised Right is the strong pick when the priority is a clean, limited-ingredient, low-carb formula - and a less obvious pick when the priority is winning over a fussy eater. Our <a href="/fresh-cat-food/reviews/raised-right">Raised Right review</a> goes deeper, and <a href="/fresh-cat-food/raised-right-vs-darwins">Raised Right vs Darwin's</a> covers the cooked-vs-raw version of this choice.`,
+      },
+      {
+        heading: "Darwin's - the raw option",
+        body:
+          `Darwin's Natural Pet is the raw choice: complete, ground, frozen raw meals with single-protein options, shipped on a subscription. For owners committed to raw feeding, it solves the two hardest parts of doing it yourself - formulation (the recipes are built to be complete rather than guesswork) and logistics (pre-portioned frozen packs instead of DIY). The high-moisture, meat-first argument that raw feeders make is genuinely aligned with feline biology. But raw is a real decision, not a flavor choice: it carries handling-hygiene responsibilities every day, needs freezer space and a thaw routine, and the raw question itself remains genuinely debated in veterinary medicine - which is why we keep saying the vet conversation comes first, especially for kittens, seniors, or any immunocompromised household member. If you're drawn to Darwin's mainly because it sounds "most natural," read our <a href="/fresh-cat-food/articles/freshpet-vs-darwins">cooked-vs-raw explainer</a> first; if you've already chosen raw deliberately, our <a href="/fresh-cat-food/reviews/darwins">Darwin's review</a> covers how it executes.`,
+      },
+      {
+        heading: "What actually matters for a cat",
+        body:
+          `Before the brand, the biology. Cats are obligate carnivores with a famously low thirst drive, so three things matter more than marketing: animal protein (a meat-first recipe), moisture (cats evolved getting water from prey and often under-drink on dry-only diets), and low carbohydrate. All three of these brands clear that bar far better than dry kibble does - they're fresh or raw, meat-forward and moisture-rich by design. The fourth factor is the one owners underestimate: acceptance. The most perfectly formulated food is worthless if your cat walks away from the bowl, and cats are notoriously willing to do exactly that. That's why variety (Smalls) and ingredient-simplicity for sensitive cats (Raised Right) matter so much in practice - they're really two different strategies for the same goal, getting a complete, moisture-rich, meat-first food into a cat that will actually eat it. Our <a href="/fresh-cat-food/articles/is-fresh-food-good-for-cats">is fresh food good for cats</a> guide goes deeper on the feline-nutrition lens.`,
+      },
+      {
+        heading: "The honest trade-offs, side by side",
+        body:
+          "Put simply: Smalls trades a premium price for the widest variety and the smoothest experience - the safest bet for an unknown or picky cat. Raised Right trades menu variety for a short, low-carb, limited-ingredient list - the better bet for a sensitive cat or an owner who wants to read every ingredient. Darwin's trades convenience and the settled-science comfort of cooked food for a committed raw-feeding philosophy - the right bet only if you've chosen raw on purpose. Two caveats apply to all three. First, they're all subscriptions with fridge-or-freezer logistics and premium pricing, so none is a casual, grab-it-at-the-store choice (if that's what you want, a retail fresh food is a different conversation). Second, we haven't verified any brand's current pricing - fresh and raw cat food costs swing with your cat's size and with constantly changing promotions, so the only number that matters is the quote for your actual cat.",
+      },
+      {
+        heading: "Which should you pick?",
+        body:
+          "Match the brand to your cat, in this order. Start with cooked vs raw: if raw gives you any hesitation, choose between Smalls and Raised Right and stop considering Darwin's. If you're staying cooked and your cat is picky or you're not sure what they'll accept, start with Smalls for its variety and textures - it's the highest-probability first choice. If your cat has sensitivities, allergies, or you specifically want a short, low-carbohydrate ingredient list, start with Raised Right. Only choose Darwin's if you've deliberately decided to feed raw, ideally after talking it through with your vet. And whichever you pick, transition gradually over a week or two - cats are especially prone to rejecting an abrupt switch - and keep your vet in the loop for kittens, seniors or any cat with a medical condition.",
+      },
+      {
+        heading: "The bottom line",
+        body:
+          `There's no single winner here, and any \"best fresh cat food\" list that crowns one for every cat is selling something. Smalls is the best default - gently cooked, cat-specific, and varied enough to win over most cats, which is why it's where we'd point someone who just wants one good answer. Raised Right is the specialist's pick for sensitive cats and clean, low-carb, limited-ingredient feeding. Darwin's is for owners who've chosen raw on purpose and want it done with formulation and delivery handled. Decide cooked vs raw first, match variety-vs-simplicity to your cat second, quote your actual cat before you commit, and transition slowly. If you want to see how all of our ranked cat brands line up together, the <a href="/fresh-cat-food">full fresh cat food comparison</a> puts them side by side.`,
+      },
+    ],
+  },
+  {
     slug: "is-freshpet-good-for-cats",
     title: "Is Freshpet Good for Cats? An Honest Review",
     description:
