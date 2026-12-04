@@ -21,6 +21,8 @@ export const freshCatFoodArticles: ArticleData[] = [
     publishedAt: "2026-12-03",
     updatedAt: "2026-12-03",
     heroColor: "#0F766E",
+    heroImage: "/article-images/smalls-vs-raised-right-vs-darwins.webp",
+    heroImageAlt: "A content cat beside a dish of fresh cat food - illustrating smalls vs raised right vs darwins",
     showTopProviders: true,
     keyTakeaways: [
       "These three solve different problems: Smalls is the gently cooked all-rounder with the widest recipe variety, Raised Right is the limited-ingredient specialist, and Darwin's is the raw option.",
