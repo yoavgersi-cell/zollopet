@@ -20,23 +20,41 @@ export default async function AboutPage() {
   const config = await getConfig();
   const experts = config.experts ?? [];
 
-  const teamSchema = experts.length > 0 ? {
+  // Brand-entity anchor: an AboutPage whose mainEntity fully describes the
+  // ZolloPet Organization, so Google and AI engines can resolve "ZolloPet" as a
+  // known entity. Emitted on every render (not gated on experts); the editorial
+  // team is only added when real people exist - we never invent authors.
+  const aboutSchema = {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    name: "zollopet.com",
-    url: "https://www.zollopet.com",
-    logo: { "@type": "ImageObject", url: "https://www.zollopet.com/zollopet.png" },
-    employee: experts.map((e) => ({
-      "@type": "Person",
-      name: e.credentials ? `${e.name}, ${e.credentials}` : e.name,
-      jobTitle: e.role,
-      description: e.bio,
-    })),
-  } : null;
+    "@type": "AboutPage",
+    name: "About ZolloPet",
+    url: `https://www.zollopet.com/${DEFAULT_VERTICAL}/about`,
+    mainEntity: {
+      "@type": "Organization",
+      name: "ZolloPet",
+      alternateName: "zollopet.com",
+      url: "https://www.zollopet.com",
+      logo: { "@type": "ImageObject", url: "https://www.zollopet.com/zollopet.png", width: 1072, height: 304 },
+      description:
+        "ZolloPet independently compares and reviews pet brands across fresh dog food, fresh cat food, pet insurance and dog DNA tests - honest reviews, pricing research, and side-by-side comparisons.",
+      slogan: "Compare the best pet products and services, honestly.",
+      knowsAbout: ["fresh dog food", "fresh cat food", "pet insurance", "dog DNA tests", "pet food delivery", "pet nutrition"],
+      areaServed: { "@type": "Country", name: "United States" },
+      sameAs: [],
+      ...(experts.length > 0 && {
+        employee: experts.map((e) => ({
+          "@type": "Person",
+          name: e.credentials ? `${e.name}, ${e.credentials}` : e.name,
+          jobTitle: e.role,
+          description: e.bio,
+        })),
+      }),
+    },
+  };
 
   return (
     <div className="min-h-screen bg-gray-50">
-      {teamSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(teamSchema) }} />}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }} />
       {/* Hero */}
       <div className="border-b border-gray-200 bg-white">
         <div className="mx-auto max-w-[900px] px-4 py-12 sm:px-6 sm:py-16">

@@ -29,6 +29,10 @@ export async function GET() {
     "",
     "Key facts: ZolloPet is an editorial affiliate site, not a seller, vet, or insurer. Verified data is marked with the month it was checked. Real customer quotes shown on review pages are reproduced from the brands' public Trustpilot profiles, including critical ones.",
     "",
+    "## Original data",
+    "",
+    line("The 2026 Fresh Dog Food Trust Index", "/fresh-dog-food-trust-index", "Fresh dog food brands ranked by verified Trustpilot customer-review records - original ZolloPet data, free to cite with attribution."),
+    "",
   ];
 
   for (let i = 0; i < published.length; i++) {

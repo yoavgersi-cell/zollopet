@@ -14,6 +14,7 @@ const COLUMNS: { title: string; links: { label: string; href: string }[] }[] = [
       { label: "Reviews", href: `/${DEFAULT_VERTICAL}/reviews` },
       { label: "Guides", href: `/${DEFAULT_VERTICAL}/articles` },
       { label: "How We Rank", href: `/${DEFAULT_VERTICAL}/how-we-rank` },
+      { label: "Trust Index", href: "/fresh-dog-food-trust-index" },
     ],
   },
   {

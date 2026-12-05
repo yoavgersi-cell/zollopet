@@ -29,6 +29,8 @@ const SHARED_STATIC_PATHS: { path: string; priority: number; changeFrequency: "w
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entries: MetadataRoute.Sitemap = [
     { url: HUB_URL, lastModified: FALLBACK_DATE, changeFrequency: "weekly", priority: 1 },
+    // Standalone linkable data asset (cross-brand, self-canonical top-level URL).
+    { url: `${HUB_URL}/fresh-dog-food-trust-index`, lastModified: FALLBACK_DATE, changeFrequency: "monthly", priority: 0.7 },
   ];
 
   for (const vertical of VERTICAL_IDS) {

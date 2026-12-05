@@ -107,9 +107,20 @@ export default function RootLayout({
                 width: 1072,
                 height: 304,
               },
+              slogan: "Compare the best pet products and services, honestly.",
+              knowsAbout: [
+                "fresh dog food",
+                "fresh cat food",
+                "pet insurance",
+                "dog DNA tests",
+                "pet food delivery",
+                "pet nutrition",
+              ],
               areaServed: { "@type": "Country", name: "United States" },
               description:
                 "Independent guides and brand comparisons across fresh pet food, pet insurance and dog DNA tests - honest reviews, pricing research, and side-by-side comparisons.",
+              // sameAs intentionally empty until real, verified brand profiles
+              // exist (social accounts, Crunchbase, etc.). We never invent them.
               sameAs: [],
             }),
           }}
