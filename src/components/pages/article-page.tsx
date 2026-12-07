@@ -19,6 +19,11 @@ import { notFound, permanentRedirect } from "next/navigation";
 // truncates around 65), descriptions <= 160, keywords front-loaded.
 const ARTICLE_SEO_OVERRIDES: Record<string, { title?: string; description?: string }> = {
   // fresh-dog-food
+  "fresh-dog-food:spot-tango-vs-freshpet": {
+    title: "Spot & Tango vs Freshpet Compared",
+    description:
+      "Spot & Tango vs Freshpet: a personalized subscription with Fresh and UnKibble formats vs gently cooked retail-fridge food - formats, puppies, portioning and cost.",
+  },
   "fresh-dog-food:farmers-dog-vs-freshpet": {
     title: "The Farmer's Dog vs Freshpet Compared",
     description:

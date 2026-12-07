@@ -13,6 +13,71 @@ export const freshDogFoodArticles: ArticleData[] = [
   freshDogFoodCompleteGuide,
   freshDogFoodHealthGuide,
   {
+    slug: "spot-tango-vs-freshpet",
+    title: "Spot & Tango vs Freshpet: Which Fresh Dog Food Wins?",
+    description:
+      "Spot & Tango vs Freshpet - a personalized subscription with Fresh and UnKibble formats against gently cooked retail-fridge food. The real differences, compared honestly.",
+    category: "Comparison",
+    readTime: "10 min read",
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+    heroColor: "#8A6D1F",
+    showTopProviders: true,
+    keyTakeaways: [
+      "Different models: Spot & Tango is a personalized subscription that builds a plan from a quiz and offers two formats - Fresh (cooked, frozen, delivered) and UnKibble (a shelf-stable fresh-dry); Freshpet is gently cooked food you buy off a store fridge with no commitment.",
+      "Spot & Tango's recipes are formulated to AAFCO all-life-stages, so they suit puppies; most Freshpet dog recipes are adult-maintenance, so puppy owners must check the label carefully.",
+      "Spot & Tango portions to your specific dog and is human-grade (USDA-certified kitchens); Freshpet is a retail generalist where portioning is on you, and it's refrigerated-only (no shelf-stable option).",
+      "Spot & Tango is a subscription with a money-back trial; Freshpet is pay-as-you-go. We haven't verified current pricing for either - quote your own dog, since fresh-food cost scales with size.",
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body:
+          "If you want food tailored to your dog with portioning handled - and you like having both a fresh option and a pantry-stable one - Spot & Tango is the pick: a personalized subscription that builds a plan from a short quiz and sells two formats, cooked-and-frozen Fresh meals and a shelf-stable fresh-dry called UnKibble. If you want a gently cooked upgrade over kibble you can grab at the store today with zero commitment, Freshpet is the pick: refrigerated rolls and pouches bought off a store fridge, no quiz, no subscription. The two biggest practical differences: Spot & Tango personalizes and is formulated for all life stages (puppies included), while Freshpet is a retail generalist whose dog recipes are mostly adult-maintenance and sold only refrigerated. The rest comes down to how you want to feed and store it.",
+      },
+      {
+        heading: "Two different models",
+        body:
+          "Spot & Tango is a direct-to-consumer subscription: you answer a quiz about your dog's age, breed, weight, activity and health, and it builds a custom plan and ships on a schedule. Freshpet is a retail product you buy from branded refrigerators in grocery and pet stores, like any grocery item. That split drives everything else - personalization, formats, storage, cost and commitment. So the first question isn't \"which food is better,\" it's \"do I want a tailored service delivered to me, or a fresh product I pick up when I'm already shopping?\" Our <a href=\"/fresh-dog-food/articles/freshpet-vs-fresh-dog-food-delivery\">Freshpet vs fresh delivery</a> overview frames that split across the category; this piece runs it specifically against Spot & Tango.",
+      },
+      {
+        heading: "The format question: Fresh, UnKibble, or a fridge roll",
+        body:
+          `This is where Spot & Tango is genuinely distinctive. It sells two formats, not one. Fresh is cooked in small batches, portioned and frozen, then shipped - you thaw and serve. UnKibble is a <a href="/fresh-dog-food/articles/what-is-fresh-dry-dog-food">fresh-dry</a> format made from real whole-food ingredients but gently dried into a shelf-stable food you keep in the cabinet and scoop, no fridge or freezer needed. That means Spot & Tango can fit a household that wants true fresh food, one that wants the convenience of a pantry-stable bag, or a mix. Freshpet, by contrast, is refrigerated-only: gently cooked rolls and pouches that must stay cold and get used within about a week of opening. If freezer or fridge space is tight, UnKibble's cabinet storage is a real advantage; if you want grab-and-serve with no thawing, Freshpet's ready-to-serve rolls are the simpler pickup. There's no single winner here - it's about which storage-and-format reality fits your kitchen.`,
+      },
+      {
+        heading: "Personalization and portioning",
+        body:
+          "Spot & Tango builds the plan around your individual dog - the quiz feeds an algorithm that sets recipe and portion to your dog's calorie and nutrient needs, so you're not guessing scoops, and weight management is built in. It also offers a topper plan (roughly fresh food for part of the bowl, kibble for the rest) for owners easing in or managing cost. Freshpet, as a retail generalist, doesn't personalize: you buy a standard product and do your own portion math off the package guide. Neither is wrong - retail food can't know your dog - but if hands-off portioning matters, that's a clear point for Spot & Tango.",
+      },
+      {
+        heading: "Life stage: the puppy difference",
+        body:
+          `A verified, concrete difference that matters if you have a young dog. Spot & Tango's recipes are formulated to meet the AAFCO profiles for <strong>all life stages</strong>, which includes growth - so they're suitable for puppies. Most Freshpet dog recipes carry the <strong>adult maintenance</strong> profile, with only some recipes rated all life stages, so a puppy owner buying Freshpet has to read the AAFCO statement on the specific roll and pick carefully (our <a href="/fresh-dog-food/articles/is-freshpet-good-for-dogs">Is Freshpet good for dogs?</a> piece covers that catch, and <a href="/fresh-dog-food/articles/fresh-dog-food-for-puppies">fresh food for puppies</a> explains why growth formulation matters). For an adult dog, both are fine; for a puppy, Spot & Tango's across-the-board all-life-stages formulation is the lower-friction choice.`,
+      },
+      {
+        heading: "Sourcing and nutrition",
+        body:
+          "Spot & Tango describes its food as human-grade, cooked in USDA-certified kitchens, and formulated with nutritionists - a sourcing standard it markets explicitly. Freshpet is gently cooked fresh food, a genuine step up in moisture and processing from kibble, but it doesn't position itself as human-grade the way Spot & Tango does, and independent reviewers note Freshpet's dog recipes often run a bit higher in carbohydrate and lower in protein than the premium delivery brands. For most healthy dogs both are complete and balanced when the label says so; if a human-grade standard or a higher-protein whole-food profile is specifically what you want, Spot & Tango leans that way. As always, the honest rule is to read the guaranteed analysis and ingredient panel on the exact recipe - that, not the brand name, is what your dog eats.",
+      },
+      {
+        heading: "Storage, logistics and commitment",
+        body:
+          "Spot & Tango's Fresh needs freezer space and a thaw-ahead routine; its UnKibble needs only a cabinet - so the brand can be as high- or low-logistics as you choose. It's a subscription, with a money-back trial for new customers and the ability to pause, cancel or adjust, and it ships to the 48 contiguous states. Freshpet asks nothing of you up front: no subscription, buy one roll to try, stop anytime - but it must stay refrigerated and gets used within roughly a week of opening, and you re-buy it on your own store runs. If you want to stock up and not think about food, Spot & Tango's delivery (especially UnKibble) is the easier rhythm; if you want zero commitment and local availability, Freshpet wins.",
+      },
+      {
+        heading: "Where each one wins",
+        body:
+          `Spot & Tango is the clear pick if you want food personalized and portioned to your dog, an all-life-stages formulation (especially for a puppy), a human-grade standard, or the flexibility to choose between true fresh and a pantry-stable fresh-dry - and you're fine with a subscription. Our <a href="/fresh-dog-food/reviews/spot-tango">Spot & Tango review</a> covers the plan in depth. Freshpet is the clear pick if you want to try fresh food today with no subscription, you value buying locally and cheaply, you don't want to manage a freezer or delivery schedule, and zero commitment matters more than personalization. A common path: use Freshpet to test whether your dog takes to fresher food at all, then move to a personalized subscription like Spot & Tango once you've decided to commit.`,
+      },
+      {
+        heading: "How to choose - and the bottom line",
+        body:
+          `Decide the model first. Ask: do I want a tailored, delivered plan or a grab-at-the-store product? Do I have a puppy (Spot & Tango's all-life-stages formulation is simpler) or an adult dog (either works)? Do I want a shelf-stable option (Spot & Tango's UnKibble) or is a fridge roll fine (Freshpet)? And which actually costs less per day for my dog's size? Get a Spot & Tango plan quote for your dog, check Freshpet's shelf price for the roll size you'd use, and compare per-day cost - we haven't verified current pricing for either and won't print numbers we can't stand behind. Both beat dry-only feeding on moisture and processing, so there's no wrong answer; transition over a week or so and check with your vet for puppies, seniors or any health condition. To see how Spot & Tango stacks up against the other delivery brands too, the <a href="/fresh-dog-food\">full fresh dog food comparison</a> ranks them side by side.`,
+      },
+    ],
+  },
+  {
     slug: "farmers-dog-vs-freshpet",
     title: "The Farmer's Dog vs Freshpet: Which Fresh Food Wins?",
     description:
