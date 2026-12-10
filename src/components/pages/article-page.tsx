@@ -19,6 +19,11 @@ import { notFound, permanentRedirect } from "next/navigation";
 // truncates around 65), descriptions <= 160, keywords front-loaded.
 const ARTICLE_SEO_OVERRIDES: Record<string, { title?: string; description?: string }> = {
   // fresh-dog-food
+  "fresh-dog-food:do-vets-recommend-fresh-dog-food": {
+    title: "Do Vets Recommend Fresh Dog Food?",
+    description:
+      "Do vets recommend fresh dog food? Vets judge the brand and the dog, not the format - what the WSAVA criteria actually ask, and why 'WSAVA-approved' is a myth.",
+  },
   "fresh-dog-food:spot-tango-vs-freshpet": {
     title: "Spot & Tango vs Freshpet Compared",
     description:

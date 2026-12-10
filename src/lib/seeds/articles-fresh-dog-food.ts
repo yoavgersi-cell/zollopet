@@ -13,6 +13,71 @@ export const freshDogFoodArticles: ArticleData[] = [
   freshDogFoodCompleteGuide,
   freshDogFoodHealthGuide,
   {
+    slug: "do-vets-recommend-fresh-dog-food",
+    title: "Do Vets Recommend Fresh Dog Food? What They Actually Say",
+    description:
+      "Do vets recommend fresh dog food? The honest answer: vets judge the brand and the dog, not the format. What the WSAVA criteria really ask, and why 'WSAVA-approved' is a myth.",
+    category: "Nutrition",
+    readTime: "9 min read",
+    publishedAt: "2026-12-10",
+    updatedAt: "2026-12-10",
+    heroColor: "#8A6D1F",
+    showTopProviders: true,
+    keyTakeaways: [
+      "Most vets don't endorse (or reject) 'fresh' as a category - they care whether a food is complete and balanced, made by a company with real nutrition expertise, and right for your specific dog.",
+      "The veterinary profession's actual framework (the WSAVA selection questions) asks about the brand's nutritionist credentials, manufacturing and quality control, research, and whether they'll share a full nutrient analysis - format isn't on the list.",
+      "\"WSAVA-approved\" is a myth: WSAVA issues no seal and certifies no brands. The lists circulating online come from blogs, not WSAVA.",
+      "A good fresh food can absolutely earn a vet's recommendation for the right dog - but 'fresh' alone is not a nutritional endorsement, and any diet switch should go through your vet first.",
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body:
+          "Most veterinarians neither broadly recommend nor reject fresh dog food as a category - because to a vet, \"fresh\" is a format, not a measure of quality. What vets actually care about is whether a food is complete and balanced for your dog's life stage, whether the company behind it has genuine nutrition expertise and quality control, and whether it fits your individual dog's health and needs. A well-formulated fresh food from a serious company can absolutely earn a vet's recommendation; a poorly formulated or unbalanced one won't, no matter how \"fresh\" it is. So the honest answer to \"do vets recommend fresh dog food?\" is: some do, for some dogs, from some brands - and the way to get a yes from your own vet is to bring them the right food, not just the fresh label.",
+      },
+      {
+        heading: "What \"vet recommended\" actually means",
+        body:
+          "Pet-food marketing throws \"vet recommended\" around loosely, so it helps to know what it means to an actual veterinarian. Vets don't evaluate food by whether it's fresh, dry, canned or raw; they evaluate whether it meets established nutritional standards and comes from a company that can prove how it's made. The single most important thing to a vet is that a food is complete and balanced - formulated to meet the AAFCO nutrient profiles for your dog's life stage - because a food that isn't complete and balanced can cause real harm over time, however premium its ingredients sound. Format is secondary. A fresh food that's complete, balanced and well-made is a perfectly legitimate diet in a vet's eyes; so is a quality kibble. The question a vet is really answering isn't \"fresh or not?\" - it's \"is this a nutritionally sound food, made by people who know what they're doing, that suits this particular dog?\"",
+      },
+      {
+        heading: "The questions vets actually ask (the WSAVA framework)",
+        body:
+          `The World Small Animal Veterinary Association (WSAVA) publishes the guidance most vets lean on for choosing a pet food, and it's worth knowing because it tells you exactly what a vet is weighing. The WSAVA selection questions ask: Does the company employ a qualified nutritionist (a PhD in animal nutrition or a board-certified veterinary nutritionist)? Who formulates the food, and what are their credentials? Does the company own and control its manufacturing, with rigorous quality control? Does it conduct research and feeding trials, and publish or share it? And will it give you a complete nutrient analysis for any product on request? Notice what's not on that list: whether the food is fresh. The framework is about formulation expertise, manufacturing rigor and transparency - which a fresh brand can meet or fail just as a kibble brand can. Our <a href="/fresh-dog-food/articles/what-is-human-grade-dog-food">guide to human-grade claims</a> covers a related labeling point vets care about.`,
+      },
+      {
+        heading: "\"WSAVA-approved\" dog food is a myth",
+        body:
+          "This one trips up a huge number of owners, so it's worth stating plainly: there is no such thing as a \"WSAVA-approved\" or \"WSAVA-certified\" dog food. WSAVA does not test, approve, certify or endorse any brand, and it does not publish a list of compliant brands. The \"WSAVA-approved brands\" lists you'll find online - usually naming a handful of big manufacturers - come from blogs and individual vets interpreting the WSAVA selection questions, not from WSAVA itself. That matters for fresh food specifically, because those informal lists skew toward long-established kibble makers simply because they've been answering the WSAVA questions the longest - not because WSAVA ruled against fresh brands. A newer fresh company that employs a board-certified nutritionist, controls its manufacturing and shares its nutrient data meets the same criteria. Don't treat \"it's not on the WSAVA list\" as a verdict; there is no official list to be on.",
+      },
+      {
+        heading: "Where vets are positive on fresh food",
+        body:
+          `Plenty of vets are genuinely open to fresh food, and for good reasons tied to specific dogs rather than the category as a whole. Fresh food's higher moisture and gentler cooking can help with palatability for picky eaters, and the precise portioning of the subscription brands is a real tool for weight management - one of the most common health problems vets see. Some dogs with finicky appetites or certain sensitivities do visibly better on a fresh diet, and a vet watching that improvement will support it. Fresh brands that work with board-certified veterinary nutritionists and run feeding trials tick the boxes vets care about. The nuance is that these are individual-dog recommendations: a vet recommending fresh food for your dog is saying \"this suits your dog,\" not \"fresh beats kibble for every dog.\" Our <a href="/fresh-dog-food/articles/is-fresh-dog-food-healthier">is fresh dog food healthier</a> piece separates the real benefits from the marketing.`,
+      },
+      {
+        heading: "Where vets are cautious",
+        body:
+          "Vets' hesitations are specific and worth taking seriously. The biggest is nutritional adequacy: any food - fresh included - that isn't genuinely complete and balanced for your dog's life stage is a risk, and home-cooked or boutique fresh recipes without formulation expertise are where vets see deficiencies. Raw fresh food draws the most caution: major veterinary bodies advise against raw diets because of pathogen and handling risks, especially in homes with children, older adults or anyone immunocompromised - a cooked fresh food sidesteps that debate, a raw one doesn't. Vets also flag cost sustainability (a diet you can't afford long-term isn't good for the dog) and over-feeding, since rich fresh food plus loose portioning can drive weight gain. None of these are arguments against fresh food as such - they're arguments for choosing a complete, well-formulated, properly portioned fresh food rather than assuming \"fresh\" equals \"healthy.\"",
+      },
+      {
+        heading: "How to choose a fresh food your vet would back",
+        body:
+          `You can pre-screen a fresh brand with the same questions a vet would ask. Does it state that recipes are formulated or reviewed by a board-certified veterinary nutritionist (a DACVN) or a PhD animal nutritionist? Does every recipe carry an AAFCO complete-and-balanced statement for the right life stage (check for your puppy, adult or all-life-stages need)? Does the company control its own manufacturing and quality testing? Will it give you a full nutrient analysis if you ask? And does it fit your dog and your budget for the long run? A fresh brand that answers those well is one your vet is far more likely to support. These are also the exact signals we weigh in our rankings - you can see how the leading fresh brands stack up in our <a href="/fresh-dog-food">fresh dog food comparison</a>, and read individual <a href="/fresh-dog-food/reviews/ollie">brand reviews</a> for how each handles formulation and sourcing.`,
+      },
+      {
+        heading: "What to ask your own vet",
+        body:
+          "Because the real answer is individual, the most useful thing you can do is turn the general question into a specific one at your next visit. Instead of \"do you recommend fresh dog food?\", bring the actual product - or two options you're weighing - and ask: Is this complete and balanced for my dog's life stage? Is it appropriate for my dog's weight, age and any health conditions? How should I transition, and over how long? And how much should I actually feed? That conversation is worth far more than any online list, because your vet knows your dog. If you do switch, do it gradually - our <a href=\"/fresh-dog-food/articles/how-to-switch-dog-food\">guide to switching dog food</a> walks through the week-or-two transition that prevents stomach upset, which is the most common reason a good food gets blamed unfairly.",
+      },
+      {
+        heading: "The bottom line",
+        body:
+          "Do vets recommend fresh dog food? Not as a blanket category - and anyone claiming vets uniformly love it, or uniformly dismiss it, is overselling. What vets recommend is food that's complete and balanced, made by a company with real nutrition expertise and quality control, and suited to the individual dog in front of them. Fresh food can meet every one of those bars, and for picky eaters, weight management and some sensitivities it's a genuinely good fit a vet will support. It can also fall short if it's not properly formulated, which is why \"fresh\" alone is never the endorsement. Ignore the mythical \"WSAVA-approved\" lists, screen a brand with the questions vets actually ask, bring the specific food to your vet, and transition slowly. Do that, and the question stops being \"do vets recommend fresh dog food?\" and becomes \"does my vet recommend this fresh food for my dog?\" - which is the only version that matters.",
+      },
+    ],
+  },
+  {
     slug: "spot-tango-vs-freshpet",
     title: "Spot & Tango vs Freshpet: Which Fresh Dog Food Wins?",
     description:
