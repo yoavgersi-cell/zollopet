@@ -75,6 +75,11 @@ const ARTICLE_SEO_OVERRIDES: Record<string, { title?: string; description?: stri
       "Is fresh food safe for puppies? The growth-formulation rules, the large-breed calcium question, and exactly what to verify before switching a pup.",
   },
   // fresh-cat-food
+  "fresh-cat-food:is-fresh-cat-food-worth-it": {
+    title: "Is Fresh Cat Food Worth It?",
+    description:
+      "Is fresh cat food worth the extra cost? What you're paying for, which cats benefit most, and when a good wet food is the smarter call - an honest breakdown.",
+  },
   "fresh-cat-food:smalls-vs-raised-right-vs-darwins": {
     title: "Smalls vs Raised Right vs Darwin's",
     description:
