@@ -178,6 +178,11 @@ const ARTICLE_SEO_OVERRIDES: Record<string, { title?: string; description?: stri
     title: "How to File a Pet Insurance Claim Fast",
   },
   // dog-dna-tests
+  "dog-dna-tests:are-dog-dna-tests-a-scam": {
+    title: "Are Dog DNA Tests a Scam?",
+    description:
+      "Are dog DNA tests a scam? No - the science is real, but the '99% accurate' marketing is overstated. What's legit, what's hype, and how to spot a junk kit.",
+  },
   "dog-dna-tests:dog-dna-test-guide": {
     description:
       "Dog DNA tests explained - how they work, breed ancestry, health screening, age and gut tests, verified pricing, and whether your dog needs one.",
