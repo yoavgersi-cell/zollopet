@@ -21,6 +21,8 @@ export const dogDnaTestsArticles: ArticleData[] = [
     publishedAt: "2026-12-17",
     updatedAt: "2026-12-17",
     heroColor: "#5B3A70",
+    heroImage: "/article-images/are-dog-dna-tests-a-scam.webp",
+    heroImageAlt: "A curious dog in soft natural light - illustrating are dog dna tests a scam",
     showTopProviders: true,
     keyTakeaways: [
       "No - dog DNA tests from reputable brands are not a scam. Genotyping is real measurement, and the health-screening side is the genuinely valuable part.",

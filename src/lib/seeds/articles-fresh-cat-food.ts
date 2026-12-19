@@ -21,6 +21,8 @@ export const freshCatFoodArticles: ArticleData[] = [
     publishedAt: "2026-12-14",
     updatedAt: "2026-12-14",
     heroColor: "#0F766E",
+    heroImage: "/article-images/is-fresh-cat-food-worth-it.webp",
+    heroImageAlt: "A content cat beside a dish of fresh cat food - illustrating is fresh cat food worth it",
     showTopProviders: true,
     keyTakeaways: [
       "Fresh cat food costs clearly more than kibble or canned - the honest question isn't whether it's 'better' in the abstract, but whether the benefits are worth the premium for your specific cat.",

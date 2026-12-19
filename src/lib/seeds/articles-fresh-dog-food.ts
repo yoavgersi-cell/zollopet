@@ -22,6 +22,8 @@ export const freshDogFoodArticles: ArticleData[] = [
     publishedAt: "2026-12-10",
     updatedAt: "2026-12-10",
     heroColor: "#8A6D1F",
+    heroImage: "/article-images/do-vets-recommend-fresh-dog-food.webp",
+    heroImageAlt: "A happy, healthy dog beside a bowl of fresh dog food - illustrating do vets recommend fresh dog food",
     showTopProviders: true,
     keyTakeaways: [
       "Most vets don't endorse (or reject) 'fresh' as a category - they care whether a food is complete and balanced, made by a company with real nutrition expertise, and right for your specific dog.",
@@ -87,6 +89,8 @@ export const freshDogFoodArticles: ArticleData[] = [
     publishedAt: "2026-12-07",
     updatedAt: "2026-12-07",
     heroColor: "#8A6D1F",
+    heroImage: "/article-images/spot-tango-vs-freshpet.webp",
+    heroImageAlt: "A happy, healthy dog beside a bowl of fresh dog food - illustrating spot tango vs freshpet",
     showTopProviders: true,
     keyTakeaways: [
       "Different models: Spot & Tango is a personalized subscription that builds a plan from a quiz and offers two formats - Fresh (cooked, frozen, delivered) and UnKibble (a shelf-stable fresh-dry); Freshpet is gently cooked food you buy off a store fridge with no commitment.",
