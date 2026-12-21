@@ -13,6 +13,71 @@ export const petInsuranceArticles: ArticleData[] = [
   petInsuranceCompleteGuide,
   petInsuranceCostGuide,
   {
+    slug: "what-does-pet-insurance-cover",
+    title: "What Does Pet Insurance Cover? Accidents, Illness & the Fine Print",
+    description:
+      "What does pet insurance actually cover? A clear breakdown of what's always covered, what needs a wellness add-on, and what's never covered - plus the dental nuance.",
+    category: "Insurance 101",
+    readTime: "9 min read",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    heroColor: "#1D4ED8",
+    showTopProviders: true,
+    keyTakeaways: [
+      "The core of a standard accident-and-illness plan: unexpected injuries and illnesses - emergencies, surgery, diagnostics, hospitalization, and prescription meds tied to a covered condition. That's the expensive stuff insurance exists for.",
+      "Routine care - vaccines, wellness exams, spay/neuter, and dental cleanings - is usually NOT in the base plan; it needs an optional wellness add-on, which tends to return only a fraction more than it costs.",
+      "Dental is the confusing one: injury and disease dental (like an extraction) is often covered under illness, but routine cleaning is preventive and isn't - and some plans exclude dental illness too, so read the policy.",
+      "Pre-existing conditions are never covered by any mainstream insurer. Exact coverage varies by plan, so the sample policy is the only document that truly answers 'is this covered?'",
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body:
+          "Pet insurance coverage falls into three buckets, and understanding them answers almost every 'does it cover...?' question. Bucket one, always covered by a standard accident-and-illness plan: the unexpected, expensive stuff - accidents, injuries, illnesses, emergencies, surgeries, diagnostics, hospitalization, and the prescription medications that treat a covered condition. Bucket two, covered only with an optional wellness add-on: routine and preventive care - vaccines, wellness exams, spay/neuter, and dental cleanings. Bucket three, never covered: pre-existing conditions, and typically purely cosmetic or elective procedures. So when you ask 'does pet insurance cover X,' the real question is which bucket X falls into - and this guide sorts the common ones for you. The one rule that overrides everything: coverage varies by plan, so the sample policy is the final word.",
+      },
+      {
+        heading: "The core: accidents and illnesses",
+        body:
+          `This is what pet insurance is really for, and what a standard plan always covers. Accidents - a broken bone, a swallowed sock, a torn ligament, a bite wound - are covered. Illnesses - infections, cancer, diabetes, allergies, digestive disease, and the thousands of conditions in between - are covered. These are the unpredictable, potentially huge bills that can force an impossible choice between your pet and your bank account, and insulating you from them is the entire point of the product. A good mental test: if it's something you'd never plan or budget for because you can't see it coming, a standard accident-and-illness plan almost certainly covers it. What it won't cover from this bucket is anything that began before your policy started - that's the pre-existing rule, which our <a href="/pet-insurance/articles/pet-insurance-pre-existing-conditions">pre-existing conditions guide</a> explains in full.`,
+      },
+      {
+        heading: "Surgery, emergencies, diagnostics and medication",
+        body:
+          `Drill into the core bucket and these are the specific, expensive line items a standard plan covers when they're tied to a covered accident or illness. Surgery: covered - from an emergency foreign-body removal to a cancer operation to an ACL repair (as long as it isn't pre-existing). Emergency and specialist care: covered, including the ER visit, hospitalization and overnight stays. Diagnostics: covered - bloodwork, X-rays, ultrasound, MRI, biopsies, the tests that figure out what's wrong. Prescription medications: covered when they treat a covered condition. These are exactly the bills that run into the thousands, which is why they sit in the always-covered bucket. How much comes back to you depends on your deductible, reimbursement rate and annual limit - our <a href="/pet-insurance/articles/pet-insurance-reimbursement-rates">reimbursement guide</a> shows how a claim is actually calculated, and <a href="/pet-insurance/articles/how-does-pet-insurance-work">how pet insurance works</a> walks the whole mechanism end to end.`,
+      },
+      {
+        heading: "The dental question, untangled",
+        body:
+          `Dental is where coverage confuses people most, so here's the honest breakdown. Dental from injury or disease is often covered under the illness part of a plan: a tooth fractured in an accident, or an extraction for periodontal disease, tooth resorption or stomatitis, is typically treated as a covered medical problem. Routine dental cleaning, though, is preventive care - it's not in the standard accident-and-illness plan, and you'd need a wellness add-on to get money back for it. The catch worth flagging: some insurers exclude dental illness too, or attach conditions to it (like requiring a recent cleaning on record), so dental is one area where plans genuinely differ. If dental matters to you - and for many dogs and cats it eventually does - it's worth confirming exactly how a plan handles both injury/disease dental and cleanings before you buy, rather than assuming.`,
+      },
+      {
+        heading: "What needs a wellness add-on",
+        body:
+          "A whole category of care isn't in a standard plan at all, because it isn't unexpected - it's the routine, plannable stuff. Vaccines, annual wellness exams, flea/tick and heartworm prevention, spay/neuter, and routine dental cleanings typically fall here. You can get money back for them, but only by adding an optional wellness (or 'routine care') rider on top of your accident-and-illness plan. Here's the honest part most pages skip: wellness add-ons tend to behave more like a pre-paid budgeting plan than true insurance, often returning only a fraction more in benefits than they cost in premium. That can still be worth it if it nudges you to keep up with preventive care, or if the math happens to favor you - but treat a wellness rider as a budgeting convenience, not as the place pet insurance earns its keep. The real value is in the accident-and-illness core.",
+      },
+      {
+        heading: "What's never covered",
+        body:
+          `Some things no mainstream pet insurer will cover, and knowing them upfront prevents the worst surprises. Pre-existing conditions - anything that showed signs before your policy (or its waiting period) started - are universally excluded; it's the single most important exclusion to understand. Beyond that, plans typically exclude purely cosmetic or elective procedures (like ear cropping or declawing), breeding and pregnancy costs, and anything experimental. Some exclude specific hereditary or congenital conditions unless you've added coverage, and most have waiting periods before coverage kicks in. The full list lives in our companion guide, <a href="/pet-insurance/articles/what-does-pet-insurance-not-cover">what pet insurance doesn't cover</a> - reading it alongside this one gives you the complete picture of where the lines are drawn.`,
+      },
+      {
+        heading: "How to check what a specific plan covers",
+        body:
+          `Because coverage varies, the only way to truly answer 'is this covered?' for your pet is to read the plan's own documents - and it's easier than it sounds if you know what to look for. Pull up the sample policy (reputable insurers publish one) and check four things: the definition of what's covered (accident-only vs accident-and-illness), the exclusions list (where pre-existing, cosmetic and breed-specific carve-outs live), whether exam fees are included or extra, and whether a wellness add-on exists for the routine care you want. Then confirm the waiting periods, because a condition that appears during a waiting period can be treated as pre-existing. If a provider won't show you a sample policy before you buy, that's a red flag. When you're ready to compare specific insurers on exactly these terms, our <a href="/pet-insurance">pet insurance comparison</a> lines them up side by side.`,
+      },
+      {
+        heading: "Is the coverage worth paying for?",
+        body:
+          `Knowing what's covered is half the decision; the other half is whether that coverage is worth the premium for your situation. The honest answer is that pet insurance earns its value in the accident-and-illness core - the five-figure emergency, the cancer diagnosis, the surgery you couldn't otherwise say yes to. If that catastrophic protection is what you want, and you buy while your pet is young and healthy (before conditions become pre-existing), the coverage is doing exactly what insurance should. If you're mainly after help with routine, predictable costs, the math is weaker, because that's the wellness-add-on territory where you get back close to what you put in. Our <a href="/pet-insurance/articles/is-pet-insurance-worth-it">is pet insurance worth it</a> guide works through that decision honestly, including when self-insuring with a savings buffer is the smarter call.`,
+      },
+      {
+        heading: "The bottom line",
+        body:
+          "What does pet insurance cover? At its core, the expensive and unpredictable: accidents, illnesses, surgeries, emergencies, diagnostics, hospitalization, and the medications that treat covered conditions - the bills that actually threaten your ability to say yes to care. Routine and preventive care (vaccines, wellness exams, spay/neuter, dental cleanings) sits outside the standard plan and needs a wellness add-on that behaves more like budgeting than insurance. Dental is the nuanced middle - disease and injury dental often covered, cleanings not - and pre-existing conditions are never covered by anyone. Because the details shift from plan to plan, treat this as the map and the sample policy as the territory: read it, check the four things above, and you'll know exactly what you're buying before you buy it.",
+      },
+    ],
+  },
+  {
     slug: "trupanion-vs-nationwide",
     title: "Trupanion vs Nationwide (VPI): How They Really Compare",
     description:

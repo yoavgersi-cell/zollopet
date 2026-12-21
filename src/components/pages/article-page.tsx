@@ -126,6 +126,11 @@ const ARTICLE_SEO_OVERRIDES: Record<string, { title?: string; description?: stri
     title: "How Often Should I Feed My Cat?",
   },
   // pet-insurance
+  "pet-insurance:what-does-pet-insurance-cover": {
+    title: "What Does Pet Insurance Cover?",
+    description:
+      "What does pet insurance cover? What's always covered, what needs a wellness add-on, what's never covered, and the dental nuance - an honest, plain-English breakdown.",
+  },
   "pet-insurance:trupanion-vs-nationwide": {
     title: "Trupanion vs Nationwide (VPI) Compared",
     description:
