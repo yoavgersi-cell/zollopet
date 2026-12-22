@@ -22,6 +22,8 @@ export const petInsuranceArticles: ArticleData[] = [
     publishedAt: "2026-12-21",
     updatedAt: "2026-12-21",
     heroColor: "#1D4ED8",
+    heroImage: "/article-images/what-does-pet-insurance-cover.webp",
+    heroImageAlt: "A calm dog and cat resting safely together at home - illustrating what does pet insurance cover",
     showTopProviders: true,
     keyTakeaways: [
       "The core of a standard accident-and-illness plan: unexpected injuries and illnesses - emergencies, surgery, diagnostics, hospitalization, and prescription meds tied to a covered condition. That's the expensive stuff insurance exists for.",
