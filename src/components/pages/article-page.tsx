@@ -19,6 +19,11 @@ import { notFound, permanentRedirect } from "next/navigation";
 // truncates around 65), descriptions <= 160, keywords front-loaded.
 const ARTICLE_SEO_OVERRIDES: Record<string, { title?: string; description?: string }> = {
   // fresh-dog-food
+  "fresh-dog-food:does-fresh-dog-food-help-with-allergies": {
+    title: "Does Fresh Dog Food Help With Allergies?",
+    description:
+      "Does fresh dog food help with allergies? It can - but only as a true novel-protein diet, and only for food allergies. Why 'fresh' alone isn't hypoallergenic.",
+  },
   "fresh-dog-food:do-vets-recommend-fresh-dog-food": {
     title: "Do Vets Recommend Fresh Dog Food?",
     description:
