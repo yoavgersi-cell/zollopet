@@ -22,6 +22,8 @@ export const freshDogFoodArticles: ArticleData[] = [
     publishedAt: "2026-12-24",
     updatedAt: "2026-12-24",
     heroColor: "#8A6D1F",
+    heroImage: "/article-images/does-fresh-dog-food-help-with-allergies.webp",
+    heroImageAlt: "A happy, healthy dog beside a bowl of fresh dog food - illustrating does fresh dog food help with allergies",
     showTopProviders: true,
     keyTakeaways: [
       "Fresh food can help a dog with a true food allergy - but only when it's used as a genuine novel-protein, limited-ingredient diet, not just because it's 'fresh.' Fresh alone is not hypoallergenic.",
