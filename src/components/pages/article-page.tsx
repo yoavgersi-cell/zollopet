@@ -80,6 +80,11 @@ const ARTICLE_SEO_OVERRIDES: Record<string, { title?: string; description?: stri
       "Is fresh food safe for puppies? The growth-formulation rules, the large-breed calcium question, and exactly what to verify before switching a pup.",
   },
   // fresh-cat-food
+  "fresh-cat-food:can-cats-eat-dog-food": {
+    title: "Can Cats Eat Dog Food?",
+    description:
+      "Can cats eat dog food? A stolen bite is fine, but not as a diet - cats need taurine, vitamin A and protein dog food lacks. An honest, vet-aware answer.",
+  },
   "fresh-cat-food:is-fresh-cat-food-worth-it": {
     title: "Is Fresh Cat Food Worth It?",
     description:

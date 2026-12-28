@@ -12,6 +12,71 @@ export const freshCatFoodArticles: ArticleData[] = [
   freshCatFoodCompleteGuide,
   freshCatFoodCostGuide,
   {
+    slug: "can-cats-eat-dog-food",
+    title: "Can Cats Eat Dog Food? What's Safe and What's Not",
+    description:
+      "Can cats eat dog food? A stolen bite won't hurt, but it can't be their diet - cats need taurine, vitamin A and more protein dog food doesn't supply. The honest, vet-aware answer.",
+    category: "Nutrition",
+    readTime: "8 min read",
+    publishedAt: "2026-12-28",
+    updatedAt: "2026-12-28",
+    heroColor: "#0F766E",
+    showTopProviders: true,
+    keyTakeaways: [
+      "A stolen bite of dog food won't hurt your cat - it isn't toxic and isn't an emergency. The problem is dog food as a regular diet, which causes real deficiencies over time.",
+      "Cats are obligate carnivores with needs dog food isn't built for: they can't make enough taurine, can't convert beta-carotene to vitamin A, can't make arachidonic acid, and need more protein than dog food supplies.",
+      "Taurine is the big one - a long-term shortfall is linked to heart disease and blindness in cats. Dog food simply isn't formulated to the feline amount.",
+      "Kittens should never be fed dog food. If you're out of cat food, your vet can advise a short-term bridge (like plain cooked chicken) - don't try to 'fix' dog food with supplements.",
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body:
+          "A cat can eat dog food occasionally without harm - a stolen mouthful from the dog's bowl is not toxic and not an emergency, so if that's why you're here, your cat is fine. What a cat cannot do is live on dog food. Cats and dogs have genuinely different nutritional requirements, and dog food is formulated for dogs - so fed as a regular diet, it leaves a cat short on several nutrients that matter a great deal, in ways that can cause serious problems over weeks to months. The short version: a nibble is nothing to worry about, but dog food is not a substitute for cat food, not even for a few days if you can avoid it, and never for a kitten. The rest of this guide explains exactly what's missing and what to do if you're ever caught without cat food.",
+      },
+      {
+        heading: "If your cat just stole a bite, relax",
+        body:
+          "Let's handle the panic case first, because it's the most common reason people ask. If your cat snuck a few pieces of the dog's food, or you've been feeding both from one bowl occasionally, there's no cause for alarm - dog food isn't poisonous to cats, and a small amount now and then does no harm. You don't need to call an emergency vet or induce anything. The concern isn't acute toxicity; it's chronic nutritional inadequacy from eating dog food instead of cat food over a sustained period. So separate the two worries: an occasional bite is a non-issue, while a pattern of a cat eating dog food as its meals is the real problem. If the latter describes your household, the sections below explain why it matters and how to fix it.",
+      },
+      {
+        heading: "Why cats aren't just small dogs",
+        body:
+          `The whole answer comes down to one fact: cats are obligate carnivores, meaning their bodies are built to get specific nutrients from animal tissue and have lost the ability to make or convert some of them the way dogs can. Dogs are flexible omnivores; they can synthesize certain nutrients from plant ingredients and tolerate a more varied diet. Cats can't, so a food designed around canine flexibility leaves feline-specific gaps. This is also why 'fresh,' 'premium' or 'high-quality' dog food doesn't solve the problem - the issue isn't the quality of the dog food, it's that it's formulated to a dog's requirements, not a cat's. A cat needs food built to the feline nutrient profile, which our <a href="/fresh-cat-food/articles/is-fresh-food-good-for-cats">guide to what cats actually need</a> walks through. The next sections cover the four nutrients where the gap bites hardest.`,
+      },
+      {
+        heading: "Taurine - the big one",
+        body:
+          "Taurine is the nutrient that makes this more than a technicality. It's an amino acid cats can't produce in sufficient amounts on their own, so they must get it from their diet - specifically from animal protein. A sustained taurine shortfall in cats is linked to serious, sometimes irreversible problems: dilated cardiomyopathy (a form of heart disease) and retinal degeneration that can lead to blindness. Cat food is formulated to supply the taurine a cat needs; dog food is not, because dogs can make their own and don't require the same dietary level. That single difference is enough on its own to rule dog food out as a cat's diet - you cannot assume a dog food carries feline-adequate taurine, and the consequences of being wrong are heart and eye damage that may not reverse. This is the nutrient most responsible for the firm 'no' to dog food as a cat's regular meal.",
+      },
+      {
+        heading: "Vitamin A, arachidonic acid, and protein",
+        body:
+          "Taurine isn't the only gap. Vitamin A: cats need it in its preformed, animal-derived form because, unlike dogs, they can't convert beta-carotene from plants into usable vitamin A - and dog food typically contains less than a cat requires. Arachidonic acid: this fatty acid is essential for cats and must come preformed from animal fat, because cats can't synthesize it from plant oils the way dogs can; a shortfall is tied to skin, coat and other problems. Protein: cats simply need more of it than dogs, and dog food is generally formulated with less protein than an obligate carnivore should eat (wet dog food is closer to a cat's needs than dry, but still not built for it). Stack these together with the taurine issue and you have a food that's missing or short on several of the exact things a cat's biology depends on - which is why the deficiencies compound rather than being a single easy fix.",
+      },
+      {
+        heading: "How long before it causes harm?",
+        body:
+          "This is the question owners most want a number for, and the honest answer is that there isn't a precise one. Sources and vets vary - problems from a dog-food diet can begin to develop anywhere from a few weeks to several months in, depending on the cat, the specific dog food, and how exclusively it's being fed. That uncertainty is exactly why it's not worth testing: because you can't see a taurine or vitamin A deficiency building, by the time symptoms appear the damage may already be done, and some of it (like taurine-related heart and eye disease) can be permanent. So don't think of it as 'how many days can I get away with it' - think of it as a diet to get off as soon as possible. An occasional bite remains harmless; a dog-food diet is a clock you can't read, which is reason enough not to start it.",
+      },
+      {
+        heading: "Kittens are an absolute no",
+        body:
+          `Everything above is more urgent for kittens. A growing kitten has even higher demands for protein, taurine, vitamin A, calcium and overall calories than an adult cat, and the consequences of shortfalls during development - skeletal problems, poor growth, organ and vision damage - can be severe and lasting. Dog food, and especially the lower-protein profile of many dog foods, is nowhere near adequate for feline growth. So while an adult cat sneaking a bite is a shrug, a kitten should never be fed dog food, not even briefly. Kittens also need food formulated specifically for growth (our <a href="/fresh-cat-food/articles/kitten-food-vs-adult-cat-food">kitten vs adult food guide</a> explains why), so if you have a kitten and no kitten-appropriate food, that's a same-day trip to the store or a call to your vet, not a dog-food stopgap.`,
+      },
+      {
+        heading: "What to do if you're out of cat food",
+        body:
+          `Sometimes the real question behind 'can cats eat dog food' is 'I've run out of cat food - what now?' If it's a one-meal gap, a small amount of plain cooked chicken or a little plain egg is a safer short-term bridge for an adult cat than dog food, because at least it's animal protein without the wrong formulation - but it's a stopgap, not a diet, and it still isn't complete. For anything beyond a meal or two, call your vet for advice rather than improvising, especially for kittens, seniors or cats with health conditions. And resist the tempting shortcut of 'fixing' dog food by adding a taurine supplement: topping up one nutrient doesn't close the other gaps and can mask a developing problem while deficiencies quietly continue. The real fix is simple - get your cat back onto a complete, feline-formulated food as soon as you can. If you're rethinking your cat's diet anyway, our <a href="/fresh-cat-food">fresh cat food comparison</a> and <a href="/fresh-cat-food/articles/wet-vs-dry-vs-fresh-cat-food">wet vs dry vs fresh explainer</a> cover the complete-and-balanced options built for cats.`,
+      },
+      {
+        heading: "The bottom line",
+        body:
+          "Can cats eat dog food? Occasionally, yes - a stolen bite is harmless and no reason to panic. As a diet, no - and it's a firmer no than most 'they're both pets' intuition suggests. Cats are obligate carnivores whose biology depends on taurine, preformed vitamin A, arachidonic acid and a high level of animal protein, and dog food is formulated for dogs, who don't share those exact needs - so fed to a cat over time it causes real, sometimes permanent deficiencies, with taurine-related heart and eye disease the most serious. Kittens should never have it at all. If you're caught short, a little plain cooked chicken beats dog food as a one-off, your vet is the right call for anything longer, and the only real answer is a complete cat food. Feed cats like the carnivores they are, and 'can cats eat dog food' stops being a question you need to worry about.",
+      },
+    ],
+  },
+  {
     slug: "is-fresh-cat-food-worth-it",
     title: "Is Fresh Cat Food Worth It? An Honest Look for Cat Owners",
     description:
