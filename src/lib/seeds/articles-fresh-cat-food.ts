@@ -21,6 +21,8 @@ export const freshCatFoodArticles: ArticleData[] = [
     publishedAt: "2026-12-28",
     updatedAt: "2026-12-28",
     heroColor: "#0F766E",
+    heroImage: "/article-images/can-cats-eat-dog-food.webp",
+    heroImageAlt: "A content cat beside a dish of fresh cat food - illustrating can cats eat dog food",
     showTopProviders: true,
     keyTakeaways: [
       "A stolen bite of dog food won't hurt your cat - it isn't toxic and isn't an emergency. The problem is dog food as a regular diet, which causes real deficiencies over time.",
