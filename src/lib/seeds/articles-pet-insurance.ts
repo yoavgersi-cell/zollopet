@@ -13,6 +13,71 @@ export const petInsuranceArticles: ArticleData[] = [
   petInsuranceCompleteGuide,
   petInsuranceCostGuide,
   {
+    slug: "can-pet-insurance-drop-you",
+    title: "Can Pet Insurance Drop You? What Can and Can't Happen",
+    description:
+      "Can pet insurance drop you for too many claims or as your pet ages? Mostly no - but there's nuance. Cancellation vs non-renewal vs rising premiums, explained honestly.",
+    category: "Insurance 101",
+    readTime: "9 min read",
+    publishedAt: "2026-12-31",
+    updatedAt: "2026-12-31",
+    heroColor: "#1D4ED8",
+    showTopProviders: true,
+    keyTakeaways: [
+      "Reputable pet insurers generally will NOT cancel or drop you for filing claims - that would defeat the whole purpose, and good policies are 'guaranteed renewable' for your pet's life.",
+      "They CAN cancel for non-payment of premium or for fraud/misrepresentation, and once you hit your annual payout limit you cover the rest yourself (that's exhaustion, not being dropped).",
+      "The real risk is at the edges: a minority of policies reserve the right to non-renew or worsen terms based on claims history, so confirm the renewal terms in writing before you buy.",
+      "A pet isn't dropped for getting old - but premiums rise with age, so the honest concern is cost over time, which is exactly why buying young and locking in guaranteed-renewable coverage matters.",
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body:
+          "For most people with a reputable insurer, the answer is reassuring: no, your pet insurance won't drop you for making claims. Dropping customers the moment they need to use their policy would defeat the entire point of insurance, and good insurers offer coverage that is 'guaranteed renewable' for the life of your pet. But the honest, complete answer has nuance, because 'drop you' can mean several different things. Insurers can cancel a policy for non-payment or fraud; a small number reserve the right to non-renew or change terms based on claims history; and even when nobody drops you, your premium can rise with age and your coverage can run out for the year once you hit your annual limit. None of those are the same as being punished for claiming - but they're real, and worth understanding before you buy. This guide separates what genuinely can't happen from what can.",
+      },
+      {
+        heading: "They won't drop you for making claims",
+        body:
+          `Start with the fear that brings most people here: 'if I actually use my pet insurance, will they cancel me?' With a reputable insurer, no. The industry norm, and the explicit policy of serious providers, is that they do not cancel or refuse to renew your coverage because you filed claims - even a lot of them, even expensive ones. This is the core promise of the product: you pay premiums while your pet is healthy so the insurer is there when your pet isn't, and an insurer that bailed the moment a claim came in wouldn't be selling insurance at all. Many providers state plainly that claims won't cause them to drop you. So if your worry is 'my dog had a big surgery, will they punish me next year,' the answer from a good insurer is that your coverage continues. The things that can go wrong are narrower and more specific, and the next sections cover them so you can buy with open eyes.`,
+      },
+      {
+        heading: "What they actually CAN cancel you for",
+        body:
+          "There are legitimate reasons an insurer can cancel a policy, and they're the same across most of the industry. The first is non-payment: if your premium lapses, your coverage lapses - which is why keeping payment details current matters more than people realize, since a missed payment can create a gap that lets a new condition become 'pre-existing.' The second is fraud or material misrepresentation: if you gave false information when enrolling - hiding a known condition, misstating your pet's age or history - the insurer can void or cancel the policy. Neither of these is 'dropped for claiming'; they're standard contract conditions that apply to essentially any insurance. The practical takeaway is simple: pay on time, and be completely honest on your application. Do those two things and the common cancellation triggers never come into play.",
+      },
+      {
+        heading: "The real risk: non-renewal and worse terms",
+        body:
+          `Here's the part the reassuring articles skip. While good insurers won't drop you for claims, not every policy is equal, and a minority reserve the right to non-renew a policy, or to renew it on worse terms, based on claims history - especially for pets that develop chronic, expensive conditions. 'Renew on worse terms' can mean a higher premium, a new exclusion, or a reduced limit. This is uncommon among the better-known providers, but the only way to know where a specific insurer stands is to read its renewal and cancellation language before you buy - and if it isn't crystal clear, ask for the answer in writing. There have even been rare, widely-reported cases of an insurer exiting a market and cancelling a large block of policies, which hit older pets with pre-existing conditions hardest because they're the hardest to re-insure elsewhere. That scenario is unusual, but it's the strongest argument for choosing an established insurer and understanding the terms up front. Our <a href="/pet-insurance/articles/what-does-pet-insurance-not-cover">what pet insurance doesn't cover</a> guide pairs well with this one for seeing where the real limits sit.`,
+      },
+      {
+        heading: "'Guaranteed renewable' is the phrase to look for",
+        body:
+          `If you take one piece of vocabulary from this article, make it this: guaranteed renewable. A guaranteed-renewable (sometimes 'lifetime' or 'continuous') policy means the insurer commits to renewing your coverage for the life of your pet as long as you keep paying and the policy stays in force - they can't single you out and refuse to renew because your pet aged or got sick. This is the protection that turns 'they won't drop me for claims' from a promise into a contractual guarantee, and it's the feature that matters most for a pet you intend to insure for years. When you compare insurers, look specifically for guaranteed-renewable or lifetime-renewal language, and treat its absence as a question to resolve before buying. It's one of the exact things we weigh when ranking insurers - you can see how they line up in our <a href="/pet-insurance">pet insurance comparison</a>.`,
+      },
+      {
+        heading: "Getting older isn't being dropped - but it costs more",
+        body:
+          `A common version of the fear is 'will they drop my pet when it gets old?' With a guaranteed-renewable policy, no - age alone doesn't end your coverage. But honesty requires the flip side: premiums generally rise as your pet ages, because older pets cost more to treat, and they can rise after a claim-heavy year too. So the real age-related risk usually isn't cancellation - it's that the premium climbs to a point where you're tempted to drop the policy yourself, right when your pet is most likely to need it. Dropping it then can be the worst outcome, because any conditions diagnosed in the meantime become pre-existing and uninsurable if you try to switch. This is the single best argument for buying while your pet is young and healthy: you lock in coverage before conditions exist and before premiums climb. Our <a href="/pet-insurance/articles/pet-insurance-for-older-dogs">pet insurance for older dogs</a> and <a href="/pet-insurance/articles/when-to-get-pet-insurance">when to get pet insurance</a> guides go deeper on the timing.`,
+      },
+      {
+        heading: "Running out of coverage vs. being dropped",
+        body:
+          `One more thing people mistake for being 'dropped': hitting your annual payout limit. Most policies cap how much they'll reimburse in a policy year, and once you reach that cap, you're responsible for any further costs that year even if they'd otherwise be covered. That can feel like the insurer abandoning you, but it's not cancellation - your policy is intact, and the limit typically resets at renewal. The fix isn't outrage, it's choosing an appropriate annual limit up front: too low a cap on a plan you're buying for catastrophic protection can leave you exposed in exactly the year a major illness strikes. Our <a href="/pet-insurance/articles/pet-insurance-annual-limits">guide to annual limits</a> explains how to pick one, and <a href="/pet-insurance/articles/pet-insurance-reimbursement-rates">how reimbursement works</a> shows how the cap interacts with your deductible and reimbursement rate. Understanding this distinction - exhausted vs cancelled - saves a lot of misplaced worry.`,
+      },
+      {
+        heading: "How to protect yourself",
+        body:
+          `You can remove almost all of this risk with a few choices at purchase. First, buy from an established insurer with explicit guaranteed-renewable or lifetime-renewal terms - that single feature neutralizes the non-renewal worry. Second, read the cancellation and renewal section of the sample policy before you buy, and if anything about non-renewal or claims-based changes is unclear, get the answer in writing. Third, buy while your pet is young and healthy, so you lock in coverage before conditions become pre-existing and before age drives premiums up. Fourth, keep your payment on file current and be scrupulously honest on your application, so you never hand the insurer a legitimate cancellation reason. And fifth, pick an annual limit suited to catastrophic protection, not the cheapest cap. Do those, and 'can pet insurance drop you' stops being a real worry - because you've chosen a policy that's built not to. If you're deciding whether it's worth it at all, our <a href="/pet-insurance/articles/is-pet-insurance-worth-it">is pet insurance worth it</a> guide is the place to start.`,
+      },
+      {
+        heading: "The bottom line",
+        body:
+          "Can pet insurance drop you? From a reputable, guaranteed-renewable insurer, not for the reason you're probably worried about - making claims won't get you cancelled, and age alone won't end your coverage. What can happen is narrower: cancellation for non-payment or fraud, non-renewal or worse terms at a minority of insurers (so read the renewal language), premiums that rise as your pet ages, and coverage that's exhausted for the year once you hit your annual cap. None of those are a good insurer punishing you for using your policy - but they're the real dynamics to understand, and most of them you can manage by buying young, choosing guaranteed-renewable coverage from an established provider, and reading the terms before you sign. Do that, and your policy will be there when you actually need it, which is the entire point of having it.",
+      },
+    ],
+  },
+  {
     slug: "what-does-pet-insurance-cover",
     title: "What Does Pet Insurance Cover? Accidents, Illness & the Fine Print",
     description:

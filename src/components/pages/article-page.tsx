@@ -136,6 +136,11 @@ const ARTICLE_SEO_OVERRIDES: Record<string, { title?: string; description?: stri
     title: "How Often Should I Feed My Cat?",
   },
   // pet-insurance
+  "pet-insurance:can-pet-insurance-drop-you": {
+    title: "Can Pet Insurance Drop You?",
+    description:
+      "Can pet insurance drop you for too many claims or as your pet ages? Mostly no - but with nuance: cancellation vs non-renewal vs rising premiums, explained honestly.",
+  },
   "pet-insurance:what-does-pet-insurance-cover": {
     title: "What Does Pet Insurance Cover?",
     description:
