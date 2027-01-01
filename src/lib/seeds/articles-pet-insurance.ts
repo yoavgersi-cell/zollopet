@@ -22,6 +22,8 @@ export const petInsuranceArticles: ArticleData[] = [
     publishedAt: "2026-12-31",
     updatedAt: "2026-12-31",
     heroColor: "#1D4ED8",
+    heroImage: "/article-images/can-pet-insurance-drop-you.webp",
+    heroImageAlt: "A calm dog and cat resting safely together at home - illustrating can pet insurance drop you",
     showTopProviders: true,
     keyTakeaways: [
       "Reputable pet insurers generally will NOT cancel or drop you for filing claims - that would defeat the whole purpose, and good policies are 'guaranteed renewable' for your pet's life.",
